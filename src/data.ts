@@ -51,17 +51,17 @@ export interface RevenuePeriodRow {
 
 export const performance2026Data = {
   eyebrow: "02 · Resultados de Mídia & Faturamento Consolidado",
-  title: "Faturamento & Mídia 2026",
+  title: "Indicadores de Mídia",
   subtitle:
-    "Consolidado de julho a dezembro (01/07 a 15/12/2026): ~R$ 20,0 mil investidos em Meta Ads e Google Ads, gerando ~2,1 mil conversas e leads a um custo médio de R$ 9,56.",
+    "Período: 12/11/2026 a 16/12/2026 (gestão V4) — R$ 4.404,74 investidos gerando 422 conversas e leads no Meta Ads e no Google Ads.",
   featuredRevenue: {
-    eyebrow: "Novembro/2026 · Gestão V4",
-    numericValue: 114,
-    decimals: 0,
-    prefix: "~R$ ",
-    suffix: " mil",
+    eyebrow: "Destaque: Valor Investido · 12/11 a 16/12",
+    numericValue: 4404.74,
+    decimals: 2,
+    prefix: "R$ ",
+    suffix: "",
     unitNote:
-      "38 festas vendidas em nov/26 (4–5 Festas Prime com Limousine na Black Friday). ROAS estimado de ~42x sobre R$ 2.707 de mídia.",
+      "422 conversas e leads iniciados no Meta Ads e no Google Ads, a um custo médio de R$ 10,44.",
     historicalContext: [
       { label: "Últimos 12 meses (até o kickoff)", value: "R$ 1.471.138,19" },
       { label: "Pico histórico (março/2026)", value: "R$ 204 mil" },
@@ -69,65 +69,65 @@ export const performance2026Data = {
     ]
   },
   channelComparison: {
-    title: "Meta Ads × Google Ads (01/07 a 15/12)",
-    subtitle: "Total investido: R$ 20.036,85 · 14.357 cliques · 2.096 conversas e leads · R$ 9,56 por conversa/lead",
+    title: "Meta Ads × Google Ads (12/11 a 16/12)",
+    subtitle: "Total investido: R$ 4.404,74 · 128.068 impressões · 3.092 cliques · 422 conversas e leads · R$ 10,44 por conversa/lead",
     rows: [
       {
         label: "Investimento",
-        metaValue: "R$ 14.756,04 (74%)",
-        googleValue: "R$ 5.280,81 (26%)",
-        metaShare: 74
+        metaValue: "R$ 2.813,59 (64%)",
+        googleValue: "R$ 1.591,15 (36%)",
+        metaShare: 64
       },
       {
-        label: "Cliques / CTR",
-        metaValue: "7.029 (1,34%)",
-        googleValue: "7.328 (6,73%)",
-        metaShare: 49
+        label: "Impressões",
+        metaValue: "100.508 (78%)",
+        googleValue: "27.560 (22%)",
+        metaShare: 78
+      },
+      {
+        label: "Cliques / CTR / CPC",
+        metaValue: "1.104 (1,10% · R$ 2,55)",
+        googleValue: "1.988 (7,21% · R$ 0,80)",
+        metaShare: 36
       },
       {
         label: "Conversas / leads",
-        metaValue: "1.703 (R$ 8,66)",
-        googleValue: "393 (R$ 13,44)",
-        metaShare: 81
-      },
-      {
-        label: "Destaques CPL",
-        metaValue: "Black Friday R$ 5,15 · Domicílio R$ 7,18",
-        googleValue: "Pesq. Geral R$ 11,45 · Spa R$ 24,90",
-        metaShare: 75
+        metaValue: "313 (R$ 8,99 · 74%)",
+        googleValue: "109 (R$ 14,60 · 26%)",
+        metaShare: 74
       }
     ] as PerformanceBarMetric[],
     metaFootnote:
-      "Alcance no Meta: 152.886 contas. Cliques do Meta = cliques no link. Meta conta conversas iniciadas por mensagem; Google conta as conversões registradas na conta."
+      "Alcance no Meta: 39.050 contas · Frequência: 2,57. Cliques do Meta = cliques no link. O Meta conta conversas iniciadas por mensagem; o Google conta as conversões registradas na conta."
   },
   cards: [
     {
       label: "Investimento",
-      value: "~R$ 20,0 mil",
-      detail: "Investidos de julho a dezembro",
-      fillPercent: 74,
-      subLabel: "Meta 74% · Google 26%"
+      value: "R$ 4,4 mil",
+      detail: "Investidos de 12/11 a 16/12",
+      fillPercent: 64,
+      subLabel: "Meta 64% · Google 36%"
     },
     {
       label: "Conversas e leads",
-      value: "~2,1 mil",
-      detail: "Meta 1.703 · Google 393",
-      fillPercent: 81,
-      subLabel: "Custo médio R$ 9,56"
+      value: "422",
+      detail: "Meta 313 · Google 109",
+      fillPercent: 74,
+      subLabel: "Custo médio R$ 10,44"
     },
     {
-      label: "Festas em novembro",
-      value: "38 festas",
-      detail: "Acima da média de 33",
-      fillPercent: 79,
-      subLabel: "4–5 Primes na Black Friday"
+      label: "Impressões",
+      value: "128 mil",
+      detail: "Meta 100,5 mil · Google 27,6 mil",
+      fillPercent: 78,
+      subLabel: "Alcance no Meta: 39.050 contas"
     },
     {
-      label: "Festa em Domicílio (Meta)",
-      value: "R$ 7,18",
+      label: "Espaço VIP (Meta)",
+      value: "R$ 8,45",
       detail: "Por conversa iniciada",
-      fillPercent: 75,
-      subLabel: "Linha com mais conversas: 473"
+      fillPercent: 72,
+      subLabel: "Campanha com mais conversas: 82"
     }
   ] as PerformanceCardMetric[],
   validationNote:

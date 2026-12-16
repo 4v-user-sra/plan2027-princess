@@ -34,7 +34,7 @@ export function Results() {
                 <span>{featuredRevenue.eyebrow}</span>
               </div>
 
-              <div className="text-5xl sm:text-6xl font-heading font-bold text-brand-gold-light tracking-tight tabular-nums mb-3">
+              <div className="text-4xl sm:text-5xl font-heading font-bold text-brand-gold-light tracking-tight tabular-nums mb-3">
                 <AnimatedCounter
                   value={featuredRevenue.numericValue}
                   decimals={featuredRevenue.decimals}
