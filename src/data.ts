@@ -121,13 +121,6 @@ export const performance2026Data = {
       detail: "Meta 100,5 mil · Google 27,6 mil",
       fillPercent: 78,
       subLabel: "Alcance no Meta: 39.050 contas"
-    },
-    {
-      label: "Espaço VIP (Meta)",
-      value: "R$ 8,45",
-      detail: "Por conversa iniciada",
-      fillPercent: 72,
-      subLabel: "Campanha com mais conversas: 82"
     }
   ] as PerformanceCardMetric[],
   validationNote:
