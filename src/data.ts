@@ -152,57 +152,58 @@ export interface CreativeWin {
 export const winsSectionData = {
   eyebrow: "03 · Criativos Campeões & Estratégias Visuais",
   title: "Criativos Campeões & Estratégias Visuais",
-  subtitle: "Criativos campeões – Princess House (jul–dez/2026).",
+  subtitle:
+    "Criativos campeões – Princess House (12/11 a 16/12/2026, gestão V4). Os 3 criativos geraram 192 das 313 conversas do Meta (61%) com 48% do investimento.",
   creatives: [
     {
       id: "win-espaco-vip",
       badge: "Criativo #01 · Meta Ads",
       title: "Espaço VIP",
-      offerTested: "Oferta pocket no Espaço VIP — maior volume de conversas iniciadas no período.",
-      visualStat: "262 conversas",
+      offerTested: "\"A opção perfeita para eternizar memórias especiais\" — maior volume de conversas iniciadas no período.",
+      visualStat: "82 conversas",
       visualPercent: 100,
       imageSrc: "/assets/aistudio/image_72bdf54a.png",
       imageAlt: "Criativo Espaço VIP — Festa VIP Princess House",
-      previewUrl: "https://fb.me/adspreview/facebook/1XXb0PbhtkGQeCM",
+      previewUrl: "https://fb.me/adspreview/facebook/26piTQPUdasF2wb",
       previewLabel: "Ver prévia do anúncio",
       metrics: [
-        { label: "Conversas iniciadas", value: "262" },
-        { label: "CPL médio", value: "R$ 8,19" },
-        { label: "Investimento", value: "R$ 2.146,37" }
+        { label: "Conversas iniciadas", value: "82" },
+        { label: "CPL médio", value: "R$ 8,45" },
+        { label: "Investimento", value: "R$ 693,23" }
       ]
     },
     {
-      id: "win-festa-prime",
+      id: "win-black-friday",
       badge: "Criativo #02 · Meta Ads",
-      title: "Festa Prime",
-      offerTested: "\"A verdadeira festa de princesa\" — menor CPL médio entre os criativos campeões.",
-      visualStat: "201 conversas",
-      visualPercent: 77,
-      imageSrc: "/assets/aistudio/image_e47438df.png",
-      imageAlt: "Criativo Festa Prime — Memórias que duram para sempre",
-      previewUrl: "https://www.instagram.com/p/DaWGMSTMKUt/",
-      previewLabel: "Ver post no Instagram",
+      title: "Black Friday",
+      offerTested: "\"Feche sua festa e ganhe um passeio de limousine\" — menor CPL médio entre os criativos campeões.",
+      visualStat: "71 conversas",
+      visualPercent: 87,
+      imageSrc: "/assets/aistudio/image_257ede8e.png",
+      imageAlt: "Criativo Black Friday — Passeio de limousine Princess House",
+      previewUrl: "https://fb.me/adspreview/facebook/1XwKl606pyCvcQO",
+      previewLabel: "Ver prévia do anúncio",
       metrics: [
-        { label: "Conversas iniciadas", value: "201" },
-        { label: "CPL médio", value: "R$ 7,88" },
-        { label: "Investimento", value: "R$ 1.584,78" }
+        { label: "Conversas iniciadas", value: "71" },
+        { label: "CPL médio", value: "R$ 5,20" },
+        { label: "Investimento", value: "R$ 369,24" }
       ]
     },
     {
       id: "win-domicilio",
       badge: "Criativo #03 · Meta Ads",
       title: "Domicílio (Festa em Domicílio)",
-      offerTested: "\"O spa vai até você\" — experiência completa levada até a casa da aniversariante.",
-      visualStat: "196 conversas",
-      visualPercent: 75,
+      offerTested: "\"Uma experiência de princesa completa, sem sair de casa\" — carrossel que mostra o que está incluso na festa.",
+      visualStat: "39 conversas",
+      visualPercent: 48,
       imageSrc: "/assets/aistudio/image_71a3cce3.png",
       imageAlt: "Criativo Festa em Domicílio — Leve a magia da Princess House para a sua casa",
-      previewUrl: "https://www.instagram.com/p/DZ5DxvbMuGa/",
-      previewLabel: "Ver post no Instagram",
+      previewUrl: "https://fb.me/adspreview/facebook/2mTSMhlK3SmcTUP",
+      previewLabel: "Ver prévia do anúncio",
       metrics: [
-        { label: "Conversas iniciadas", value: "196" },
-        { label: "CPL médio", value: "R$ 8,47" },
-        { label: "Investimento", value: "R$ 1.659,40" }
+        { label: "Conversas iniciadas", value: "39" },
+        { label: "CPL médio", value: "R$ 7,28" },
+        { label: "Investimento", value: "R$ 283,83" }
       ]
     }
   ] as CreativeWin[],

@@ -6,11 +6,12 @@ import { Award, Sparkles, ExternalLink } from 'lucide-react';
 function CreativePreviewImage({ src, alt, title }: { src: string; alt: string; title: string }) {
   const [hasError, setHasError] = useState(false);
 
-  if (hasError) {
+  if (!src || hasError) {
     return (
-      <div className="mb-6 rounded-[10px] border border-brand-gold/20 bg-gradient-to-br from-brand-surface via-brand-black to-brand-graphite h-80 flex flex-col items-center justify-center p-6 text-center">
-        <Sparkles className="w-6 h-6 text-brand-gold mb-2" />
-        <span className="text-xs font-heading font-semibold text-brand-gold-light">{title}</span>
+      <div className="mb-6 rounded-[10px] border border-brand-gold/20 bg-gradient-to-br from-brand-surface via-brand-black to-brand-graphite h-80 flex flex-col items-center justify-center p-6 text-center gap-2">
+        <Sparkles className="w-6 h-6 text-brand-gold" />
+        <span className="text-sm font-heading font-semibold text-brand-gold-light">{title}</span>
+        <span className="text-xs text-brand-ivory/55">Imagem do anúncio não enviada</span>
       </div>
     );
   }
